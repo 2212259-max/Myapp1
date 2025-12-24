@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Antigravity Simulator</string>
+    
+    <!-- Dashboard -->
+    <string name="welcome_title">Welcome to Antigravity!</string>
+    <string name="welcome_subtitle">Explore how objects behave in different gravity conditions</string>
+    <string name="btn_simulator">Gravity Simulator</string>
+    <string name="btn_comparison">Planet Comparison</string>
+    <string name="btn_learn">Learn About Gravity</string>
+    <string name="btn_quiz">Take Quiz</string>
+    
+    <!-- Simulator -->
+    <string name="simulator_title">Gravity Simulator</string>
+    <string name="tap_to_add">Tap anywhere to add objects!</string>
+    <string name="gravity_label">Gravity Level:</string>
+    <string name="zero_g">Zero G</string>
+    <string name="earth_g">Earth (1G)</string>
+    <string name="high_g">High G</string>
+    <string name="sensor_mode">Sensor Mode</string>
+    <string name="btn_clear">Clear All</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    
+    <!-- Comparison -->
+    <string name="comparison_title">Gravity Comparison</string>
+    <string name="btn_drop">Drop Objects!</string>
+    <string name="btn_reset">Reset</string>
+    <string name="earth">Earth</string>
+    <string name="moon">Moon</string>
+    <string name="mars">Mars</string>
+    <string name="space">Space</string>
+    <string name="gravity_earth">9.8 m/s²</string>
+    <string name="gravity_moon">1.6 m/s²</string>
+    <string name="gravity_mars">3.7 m/s²</string>
+    <string name="gravity_space">0 m/s²</string>
+    
+    <!-- Learn -->
+    <string name="learn_title">Learn About Gravity</string>
+    
+    <!-- Quiz -->
+    <string name="quiz_title">Gravity Quiz</string>
+    <string name="score_label">Score: %1$d/%2$d</string>
+    <string name="btn_next">Next Question</string>
+    <string name="btn_restart">Restart Quiz</string>
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="your_score">Your Score: %1$d out of %2$d</string>
+    <string name="great_job">Great job! 🚀</string>
+    <string name="keep_learning">Keep learning! You can do better!</string>
+</resources>

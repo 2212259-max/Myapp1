@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Space Theme Colors -->
+    <color name="space_dark">#0D1B2A</color>
+    <color name="space_medium">#1B263B</color>
+    <color name="space_light">#415A77</color>
+    <color name="accent_blue">#64B5F6</color>
+    <color name="accent_purple">#9C27B0</color>
+    <color name="accent_cyan">#00BCD4</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_pink">#E91E63</color>
+    
+    <!-- Planet Colors -->
+    <color name="earth_color">#4CAF50</color>
+    <color name="moon_color">#9E9E9E</color>
+    <color name="mars_color">#E64A19</color>
+    <color name="space_color">#1A1A2E</color>
+    
+    <!-- UI Colors -->
+    <color name="card_background">#1E3A5F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="button_primary">#5E35B1</color>
+    <color name="button_hover">#7E57C2</color>
+</resources>

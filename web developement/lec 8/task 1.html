@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>User Details Form</title>
+  <style>
+    form {
+      max-width: 360px;
+      margin: 24px auto;
+      display: grid;
+      gap: 12px;           /* vertical spacing between fields */
+    }
+    label {
+      display: block;      /* puts label on its own line */
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 18px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 15px 19px;
+      border: none;
+      border-radius: 17px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <div>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" placeholder="Enter your name" required>
+    </div>
+
+    <div>
+      <label for="city">City</label>
+      <input id="city" name="city" type="text" placeholder="Enter your city" required>
+    </div>
+
+    <div>
+      <label for="pincode">Pincode</label>
+      <input id="pincode" name="pincode" type="text" inputmode="numeric" pattern="\\d{5,6}" placeholder="e.g., 400001" required>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
